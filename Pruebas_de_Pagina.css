@@ -1,0 +1,41 @@
+
+header{
+    color: aliceblue;
+    display: flex;
+    position: sticky;
+    top: 0;
+    background-color: rgb(43, 41, 41);
+    z-index: 100;
+    height: 50px;
+    width: 100%;
+
+    
+    
+    justify-content: center;
+    align-items: center;
+}
+
+section{
+    height:100vh;
+    width: 100%;
+    background-position:center;
+    background-repeat: no-repeat;
+    background-size: cover;
+   background-attachment: fixed;
+   gap: 20px;
+}
+
+.image-1 {
+    gap: 20px;
+  background-image: url("https://areajugones.sport.es/wp-content/uploads/2024/11/dark-souls-3-1560x880.jpg.webp")
+}
+
+.image-2 {
+  background-image: url("https://p325k7wa.twic.pics/high/dark-souls/dark-souls-1/00-page-setup/ds1_game-thumbnail.jpg?twic=v1/resize=590/step=10/quality=80");
+}
+.image-3 {
+  background-image: url("https://images.pexels.com/photos/1144176/pexels-photo-1144176.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=750&w=1260");
+}
+.image-4 {
+  background-image: url("https://areajugones.sport.es/wp-content/uploads/2024/11/dark-souls-3-1560x880.jpg.webp");
+}
